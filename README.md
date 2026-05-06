@@ -10,7 +10,7 @@ categories — and burns CLAWD to do it.
 > Contract is unchanged on Base. Frontend has four small changes — see
 > [`CHANGES.md`](./CHANGES.md) for the diff.
 
-- **Live URL:** TBD (added after IPFS deploy)
+- **Live URL:** https://bafybeibe6hbxkngh3hrh5t3btr7ldmimxfy3jlth4wre3yihtq6li2d5z4.ipfs.community.bgipfs.com/
 - **Chain:** Base (8453)
 - **Contract:** [`0x1C67563F968256778847407583d9E6aBe1e263e7`](https://basescan.org/address/0x1C67563F968256778847407583d9E6aBe1e263e7)
 - **CLAWD token:** [`0x9f86dB9fc6f7c9408e8Fda3Ff8ce4e78ac7a6b07`](https://basescan.org/token/0x9f86dB9fc6f7c9408e8Fda3Ff8ce4e78ac7a6b07)

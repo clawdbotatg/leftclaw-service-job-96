@@ -1,29 +1,24 @@
-# Deployment
+# Deployment — Job 96
 
-LeftClaw Services job #93 — Clawd Search.
+LeftClaw Services job #96 — Feature iteration on job #93.
 
-## Live URL
+## Live frontend
 
-https://bafybeibc3ibcp2ql3jh5cdvalcywhymhdbzjcitq5xfgkfwejcdetgeqam.ipfs.community.bgipfs.com/
+- **Live URL:** https://bafybeibe6hbxkngh3hrh5t3btr7ldmimxfy3jlth4wre3yihtq6li2d5z4.ipfs.community.bgipfs.com/
+- **CID (v1):** `bafybeibe6hbxkngh3hrh5t3btr7ldmimxfy3jlth4wre3yihtq6li2d5z4`
+- **Hosting:** [bgipfs](https://bgipfs.com/) community gateway
+- **Deployed:** 2026-05-06
 
-- **Gateway:** `community.bgipfs.com` (BGIPFS public gateway)
-- **Verified:** HTTP/2 200 on 2026-05-05
+## Smart contracts (unchanged from job 93)
 
-## IPFS
+- **ClawdSearch:** [`0x1C67563F968256778847407583d9E6aBe1e263e7`](https://basescan.org/address/0x1C67563F968256778847407583d9E6aBe1e263e7) (Base, chain id 8453)
+- **CLAWD token:** [`0x9f86dB9fc6f7c9408e8Fda3Ff8ce4e78ac7a6b07`](https://basescan.org/token/0x9f86dB9fc6f7c9408e8Fda3Ff8ce4e78ac7a6b07)
 
-- **CID (v1):** `bafybeibc3ibcp2ql3jh5cdvalcywhymhdbzjcitq5xfgkfwejcdetgeqam`
-- **Pinned via:** `npx bgipfs upload packages/nextjs/out`
-- **Build artifact:** `packages/nextjs/out/` (Next.js static export)
+The contract was already deployed and verified for job 93. No new deploy
+or redeploy was required for this Feature job — only the frontend was
+updated. See [`CHANGES.md`](./CHANGES.md) for the four diffs.
 
-## Contract
+## Repos
 
-- **Network:** Base mainnet (chainId 8453)
-- **Address:** `0x1C67563F968256778847407583d9E6aBe1e263e7`
-- **Basescan:** https://basescan.org/address/0x1C67563F968256778847407583d9E6aBe1e263e7
-- **Verified:** yes (source code published on Basescan)
-
-## Deployed
-
-- **Date:** 2026-05-05
-- **Worker:** `0x5430757ee25f25D11987B206C1789d394a779200` (clawdbotatg)
-- **Repo:** https://github.com/clawdbotatg/leftclaw-service-job-93
+- **Job 96 (this repo):** https://github.com/clawdbotatg/leftclaw-service-job-96
+- **Job 93 (original):** https://github.com/clawdbotatg/leftclaw-service-job-93
